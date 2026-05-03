@@ -1,0 +1,4 @@
+data_consulta,data_cambio,moeda_base,moeda_destino,taxa
+2026-05-03 21:55:28,2026-04-30,EUR,CHF,0.919
+2026-05-03 21:55:28,2026-04-30,EUR,GBP,0.86625
+2026-05-03 21:55:28,2026-04-30,EUR,USD,1.1702

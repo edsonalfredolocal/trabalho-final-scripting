@@ -1,0 +1,5 @@
+data,documento,cliente,valor,estado
+2026-04-02,FT2026/001,Cliente A,1250.00,pago
+2026-04-08,FT2026/002,Cliente B,780.50,pendente
+2026-04-15,FT2026/003,Cliente C,430.25,pago
+

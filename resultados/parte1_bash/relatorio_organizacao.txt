@@ -1,0 +1,9 @@
+Relatorio de organizacao de ficheiros financeiros
+Data de execucao: 2026-05-03 20:58:45
+
+Ficheiros .csv processados: 2
+Ficheiros .log processados: 1
+Ficheiros .txt processados: 0
+
+Total de ficheiros processados: 3
+Resultado: organizacao concluida com sucesso.
